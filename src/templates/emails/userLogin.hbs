@@ -1,0 +1,31 @@
+{{!-- login-security.handlebars --}}
+{{> header}}
+
+<section style="padding: 20px; font-family: Arial, sans-serif;">
+    <h2 style="color: #444; text-align: center;">New Login Alert</h2>
+
+    <p style="color: #666; text-align: center; margin-top: 10px;">
+        We noticed a login to your account from a new device or location. If this was you, no further action is
+        required.
+        If you did not initiate this login, please secure your account immediately.
+    </p>
+
+    <div
+        style="border: 1px solid #ddd; padding: 15px; margin: 20px auto; width: 80%; border-radius: 8px; background-color: #f9f9f9;">
+        <h3 style="color: #555;">Login Details:</h3>
+        <ul style="list-style: none; padding: 0;">
+            <li><strong>Device:</strong> {{device}}</li>
+            <li><strong>Agent:</strong> {{browser}}</li>
+            <li><strong>Location:</strong> {{location}}</li>
+            <li><strong>IP Address:</strong> {{ip_address}}</li>
+            <li><strong>Time:</strong> {{login_time}}</li>
+        </ul>
+    </div>
+
+    <p style="color: #888; text-align: center;">
+        If you suspect any unauthorized activity, please <a href="{{reset_password_url}}" style="color: #007bff;">reset
+            your password</a> or contact our support team immediately.
+    </p>
+</section>
+
+{{> footer}}

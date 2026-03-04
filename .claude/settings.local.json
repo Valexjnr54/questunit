@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e:*)",
+      "Bash(docker ps:*)",
+      "Bash(docker run:*)",
+      "Bash(brew list:*)",
+      "Read(//opt/homebrew/opt/**)",
+      "Bash(docker exec:*)",
+      "Bash(ls:*)",
+      "Bash(npx sequelize-cli:*)",
+      "Bash(grep:*)",
+      "Bash(npm install:*)",
+      "Bash(yarn add:*)"
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{"start:dev": "yarn db:migrate ; nodemon --ignore dist/ --ignore test/ --exec babel-node ./src/bin/www.js"}
